@@ -1,0 +1,59 @@
+<%- include('cabecalho.ejs') %>
+<main>
+    <div class="container">
+        <div class="page-header">
+            <div>
+                <h2>Lista de Artistas</h2>
+            </div>
+            <a href="/artista/novo" class="btn btn-success">+ Novo Artista</a>
+        </div>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nome</th>
+                        <th>País</th>
+                        <th>Ano de Início</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Padre Zezinho</td>
+                        <td>Brasil</td>
+                        <td>1967</td>
+                        <td>
+                            <a href="/artista/PadreZezinho" class="link">Ver detalhes</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Padre Marcelo Rossi</td>
+                        <td>Brasil</td>
+                        <td>1998</td>
+                        <td>
+                            <a href="/artista/PadreMarcelo" class="link">Ver detalhes</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Frei Gilson</td>
+                        <td>Brasil</td>
+                        <td>2000</td>
+                        <td>
+                            <a href="/artista/FreiGilson" class="link">Ver detalhes</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Ir. Kelly Patrícia</td>
+                        <td>Brasil</td>
+                        <td>1995</td>
+                        <td>
+                            <a href="/artista/IrKelly" class="link">Ver detalhes</a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</main>
+<%- include('rodape.ejs') %>

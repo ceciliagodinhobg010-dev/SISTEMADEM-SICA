@@ -1,0 +1,40 @@
+<%- include('cabecalho.ejs') %>
+<main>
+    <div class="container">
+        <h2>Bem-vindo ao Sistema de Artistas</h2>
+
+        <div class="info-box">
+            <p>Este sistema permite gerenciar informações sobre artistas, gêneros musicais e músicas. Navegue pelas seções abaixo para visualizar, adicionar e gerenciar os dados.</p>
+        </div>
+
+        <div class="cards-container">
+            <div class="card">
+                <h3>Artistas</h3>
+                <p>Gerencie informações sobre artistas musicais, incluindo nome, país de origem e ano de início da carreira.</p>
+                <div class="card-buttons">
+                    <a href="/artista" class="btn btn-success">Ver Artistas</a>
+                    <a href="/artista/novo" class="btn btn-primary">Cadastrar Artista</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Gêneros</h3>
+                <p>Cadastre e visualize diferentes gêneros musicais com suas características e descrições.</p>
+                <div class="card-buttons">
+                    <a href="/genero" class="btn btn-success">Ver Gêneros</a>
+                    <a href="/genero/novo" class="btn btn-primary">Cadastrar Gênero</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Músicas</h3>
+                <p>Mantenha um catálogo completo de músicas com informações sobre artista, gênero e ano de lançamento.</p>
+                <div class="card-buttons">
+                    <a href="/musica" class="btn btn-success">Ver Músicas</a>
+                    <a href="/musica/novo" class="btn btn-primary">Cadastrar Música</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+<%- include('rodape.ejs') %>

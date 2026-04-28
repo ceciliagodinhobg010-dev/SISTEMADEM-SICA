@@ -1,0 +1,34 @@
+<%- include('cabecalho.ejs')%>
+    <main class="container">
+        <div class="success-container">
+            <div class="success-icon">✓</div>
+            <h2>Cadastrado com Sucesso!</h2>
+            <p class="success-message">O artista foi cadastrado no sistema.</p>
+
+            <div class="detail-box">
+                <h3>Dados Cadastrados</h3>
+                
+                <div class="detail-item">
+                    <label>Nome:</label>
+                    <p id="display-nome"><%=nome%></p>
+                </div>
+                
+                <div class="detail-item">
+                    <label>País:</label>
+                    <p id="display-pais"><%=pais%></p>
+                </div>
+                
+                <div class="detail-item">
+                    <label>Ano de Início:</label>
+                    <p id="display-ano"><%=anoInicio%></p>
+                </div>
+            </div>
+
+            <div class="success-buttons">
+                <a href="/artista/novo" class="btn btn-success">Cadastrar Outro Artista</a>
+                <a href="/artista" class="btn btn-primary">Ver Lista de Artistas</a>
+                <a href="/" class="btn btn-secondary">Voltar ao Início</a>
+            </div>
+        </div>
+    </main>
+<%- include('rodape.ejs')%>

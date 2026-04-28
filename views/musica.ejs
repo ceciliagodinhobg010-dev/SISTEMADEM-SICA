@@ -1,0 +1,40 @@
+<%- include('cabecalho.ejs') %>
+<main>
+    <div class="container">
+        <div class="page-header">
+            <div>
+                <h2>Lista de musicas</h2>
+            </div>
+            <a href="/musica/nova" class="btn btn-success">+ Nova Música</a>
+        </div>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nome</th>
+                        <th>Artista</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Um Certo Galileu</td>
+                        <td>Padre Zezinho</td>
+                        <td>
+                            <a href="/musica/Galileu" class="link">Ver detalhes</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Tu És o Centro</td>
+                        <td>Frei Gilson</td>
+                        <td>
+                            <a href="/musica/Centro" class="link">Ver detalhes</a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</main>
+<%- include('rodape.ejs') %>
